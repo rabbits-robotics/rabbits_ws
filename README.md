@@ -3,6 +3,20 @@ ATTRACTS向け開発ロボット用のROS2パッケージ群の環境構築用�
 
 [![CI](https://github.com/rabbits-robotics/rabbits_ws/actions/workflows/ci.yml/badge.svg)](https://github.com/rabbits-robotics/rabbits_ws/actions/workflows/ci.yml)
 
+## パッケージ
+
+| パッケージ | 役割 |
+|---|---|
+| [rabbits_bringup](https://github.com/rabbits-robotics/rabbits_bringup) | 機体を動かすための横断 launch と、機体ごとのコミット固定版 `.repos` |
+| [rabbits_bridge](https://github.com/rabbits-robotics/rabbits_bridge) | PC（ROS 2）と機体のファームをつなぐノード |
+| [rabbits_interface](https://github.com/rabbits-robotics/rabbits_interface) | 人の操作（ゲームパッド、ゲーム側の入力）を機体への指令に変換するノード |
+| [rabbits_description](https://github.com/rabbits-robotics/rabbits_description) | 機体の URDF（xacro）と rviz での表示 launch |
+| [rabbits_gui](https://github.com/rabbits-robotics/rabbits_gui) | 操作者が見るための道具（rviz の Command / Actual の 2 体表示） |
+| [rabbits_sim](https://github.com/rabbits-robotics/rabbits_sim) | ファームの代わりに応答する偽ファーム。実機なしで bridge から先を動かす |
+| [rabbits_msgs](https://github.com/rabbits-robotics/rabbits_msgs) | ROS 2 メッセージ定義 |
+| [rabcl](https://github.com/rabbits-robotics/rabcl) | 共通ライブラリ。モータ・センサのドライバ、制御器、通信フレーム |
+| [rabcl_ros2](https://github.com/rabbits-robotics/rabcl_ros2) | rabcl の ROS 2 向けラッパー |
+
 ## 事前準備
 gamma の Pi 5（ワークスペース、ゲームパッドの Bluetooth、自動起動の systemd サービス）の手順は [robot_ws/gamma](https://github.com/rabbits-robotics/gamma) の README「環境構築（Raspberry Pi 5 側）」にまとめてある。以下は OS と ROS 2 を入れるときの参考リンク。
 
