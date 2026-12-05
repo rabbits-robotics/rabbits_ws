@@ -56,7 +56,7 @@ Dev Container を使う。Windows / macOS / Linux のどれでも、Docker と V
 
 ### GUI（rviz2 など）
 
-Docker Desktop はホスト側の WSLg を `/run/desktop/mnt/host/wslg` に見せているので、devcontainer.json でそれをコンテナにマウントし、`DISPLAY=:0` で X11 として表示する。描画はソフトウェア OpenGL（`LIBGL_ALWAYS_SOFTWARE=1`）。
+Docker Desktop はホスト側の WSLg を `/run/desktop/mnt/host/wslg` に見せているので、devcontainer.json でそれをコンテナにマウントし、`DISPLAY=:0` で X11 として表示する。描画はソフトウェア OpenGL（`LIBGL_ALWAYS_SOFTWARE=1`）。日本語のフォント（`fonts-noto-cjk`）を入れてあり、rviz2 のパネルやテキストの日本語も表示できる。
 
 ```bash
 ros2 launch rabbits_description display.launch.py use_gui:=true

@@ -1,6 +1,7 @@
 FROM ros:jazzy-ros-base
 
 # CI（.github/workflows/ci.yml）と同じツール一式 + 開発用の最低限
+# fonts-noto-cjk は、rviz2 のパネルやテキストに日本語を出すため（無いと □ になる）
 RUN apt-get update && apt-get install -y --no-install-recommends \
     git \
     sudo \
@@ -16,6 +17,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     ros-jazzy-xacro \
     ros-jazzy-robot-state-publisher \
     ros-jazzy-joint-state-publisher-gui \
+    fonts-noto-cjk \
     && rm -rf /var/lib/apt/lists/*
 
 # ros:jazzy イメージ既定の非 root ユーザー（ubuntu, uid 1000）に sudo を許可
